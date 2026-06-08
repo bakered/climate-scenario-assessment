@@ -33,6 +33,9 @@ Thumbs.db
 .env
 *.env
 
+# Working notes
+claude_notes.html
+
 # pytest / coverage
 .pytest_cache/
 .coverage
