@@ -1,0 +1,9 @@
+.git/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+data/raw/
+outputs/
+.DS_Store
+claude_notes.html
